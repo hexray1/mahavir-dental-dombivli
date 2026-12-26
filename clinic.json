@@ -1,0 +1,192 @@
+{
+  "slug": "mahavir-dental-dombivli",
+  "name": "Mahavir Dental Clinic",
+  "short_name": "Mahavir Dental",
+  "brand_mark": "M",
+  "tagline": "Dental Clinic · Dombivli East",
+  "city": "Dombivli",
+  "area": "Manpada Road, Dombivli East",
+  "state": "Maharashtra",
+  "pincode": "421201",
+  "address": "Room No. 2, Ganga Jamuna Building, 1st Floor, Opposite Pandurang School, Near Gaondevi Mandir, Manpada Road, Dombivli East, Thane, Maharashtra 421201",
+  "landmark": "Opposite Pandurang School, near Gaondevi Mandir, Manpada Road",
+  "phone_display": "099304 09832",
+  "phone_tel": "+919930409832",
+  "whatsapp": null,
+  "email": null,
+  "rating": 4.8,
+  "review_count": 681,
+  "five_star_count": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Mahavir+Dental+Clinic+Manpada+Road+Dombivli+East",
+  "maps_embed": null,
+  "site_url": "https://mahavir-dental-dombivli.vercel.app",
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "6:00 PM – 10:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "11:00 AM – 2:00 PM"
+    }
+  ],
+  "hours_summary": "Mon–Sat 6–10 PM · Sun 11 AM–2 PM (confirm on call)",
+  "open_hours": {
+    "1": [
+      [
+        18,
+        22
+      ]
+    ],
+    "2": [
+      [
+        18,
+        22
+      ]
+    ],
+    "3": [
+      [
+        18,
+        22
+      ]
+    ],
+    "4": [
+      [
+        18,
+        22
+      ]
+    ],
+    "5": [
+      [
+        18,
+        22
+      ]
+    ],
+    "6": [
+      [
+        18,
+        22
+      ]
+    ],
+    "0": [
+      [
+        11,
+        14
+      ]
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Hardik J. Shah",
+    "role": "Dental Surgeon",
+    "qualifications": "BDS (Mum.)",
+    "bio": [
+      "Dr. Hardik J. Shah is the dental surgeon behind Mahavir Dental Clinic on Manpada Road, Dombivli East. The clinic describes its approach as painless care with modern technology, covering complete care for dental and facial aesthetics.",
+      "Public listings note around 17 years in healthcare for the clinic's Justdial profile, with a second Mahavir location at Katai Naka on Kalyan–Shil Road."
+    ],
+    "focus": [
+      "Cosmetic Dentistry",
+      "Facial Aesthetics",
+      "Painless Dental Care",
+      "General Dentistry"
+    ]
+  },
+  "languages": [
+    "English"
+  ],
+  "services_listed": [
+    "cosmetic-smile-design"
+  ],
+  "facilities": [],
+  "consult_fee": "₹100",
+  "accent": {
+    "accent": "#b4232e",
+    "accent_d": "#8f1b24",
+    "accent_soft": "#fae8e9",
+    "ink": "#2b0d10",
+    "ink_2": "#40161a",
+    "glow": "rgba(180,35,46,.22)"
+  },
+  "images": {
+    "hero": "3845189.jpg",
+    "about": "4269370.jpg",
+    "doctor": "3845548.jpg",
+    "gallery": [
+      "3845189.jpg",
+      "6627562.jpg",
+      "3845125.jpg",
+      "6502306.jpg",
+      "4269361.jpg",
+      "3845624.jpg",
+      "4269370.jpg",
+      "3845548.jpg"
+    ]
+  },
+  "copy": {
+    "hero_lines": [
+      "Painless dental care",
+      "on *Manpada Road*, Dombivli"
+    ],
+    "hero_sub": "Mahavir Dental Clinic, opposite Pandurang School near Gaondevi Mandir, offers complete care for your dental and facial aesthetics with modern, gentle techniques.",
+    "why_intro": "A neighbourhood clinic in Dombivli East focused on comfort, appearance and honest guidance.",
+    "why_points": [
+      [
+        "Painless-first approach",
+        "The clinic describes its care as painless treatment supported by modern technology."
+      ],
+      [
+        "Dental + facial aesthetics",
+        "Complete care for dental and facial aesthetics under one roof on Manpada Road."
+      ],
+      [
+        "Evening-friendly hours",
+        "Weekday evening sessions suit office-goers and students in Dombivli East; please confirm timings on call."
+      ],
+      [
+        "Easy to find",
+        "Opposite Pandurang School and near Gaondevi Mandir — a familiar Manpada Road landmark."
+      ]
+    ],
+    "about_intro": "Complete care for your dental and facial aesthetics in Dombivli East.",
+    "about_paras": [
+      "Mahavir Dental Clinic is located on the first floor of Ganga Jamuna Building, Manpada Road, opposite Pandurang School and near Gaondevi Mandir in Dombivli East.",
+      "Led by Dr. Hardik J. Shah, BDS (Mum.), the clinic focuses on painless care with modern technology and complete dental and facial aesthetic treatment. A second Mahavir location operates at Katai Naka on Kalyan–Shil Road.",
+      "The clinic holds a 4.8-star Justdial rating across 681 ratings. Call 099304 09832 to confirm current timings and book your visit."
+    ],
+    "doctor_intro": "Dr. Hardik J. Shah, BDS (Mum.), is a dental surgeon providing painless, technology-supported care at Mahavir Dental Clinic.",
+    "journey_intro": "From your first evening visit on Manpada Road to the final polish, treatment is planned around your comfort.",
+    "reviews_intro": "Mahavir Dental Clinic is rated 4.8 stars across 681 Justdial ratings.",
+    "location_note": "Find us on the first floor of Ganga Jamuna Building, Manpada Road — opposite Pandurang School, near Gaondevi Mandir, Dombivli East.",
+    "footer_about": "Mahavir Dental Clinic, Manpada Road, Dombivli East — painless dental and facial aesthetic care by Dr. Hardik J. Shah.",
+    "cta_title": "Book your visit in Dombivli East",
+    "cta_sub": "Call Mahavir Dental Clinic on 099304 09832 to confirm timings and schedule your appointment.",
+    "seo_title": "Mahavir Dental Clinic, Dombivli East | Dr. Hardik J. Shah",
+    "seo_desc": "Mahavir Dental Clinic, Manpada Road, Dombivli East. Painless dental and facial aesthetic care by Dr. Hardik J. Shah BDS. Rated 4.8 from 681 Justdial ratings. Call 099304 09832."
+  },
+  "reviews": [],
+  "faqs": [
+    [
+      "Where is Mahavir Dental Clinic located?",
+      "Room No. 2, Ganga Jamuna Building, 1st Floor, Manpada Road, opposite Pandurang School, near Gaondevi Mandir, Dombivli East 421201."
+    ],
+    [
+      "Who is the doctor at Mahavir Dental Clinic?",
+      "Dr. Hardik J. Shah, BDS (Mum.), dental surgeon."
+    ],
+    [
+      "What are the clinic timings?",
+      "Justdial lists Monday to Saturday 6:00 PM to 10:00 PM and Sunday 11:00 AM to 2:00 PM for the Manpada Road clinic. Timings can change, so please confirm on call."
+    ],
+    [
+      "What is the consultation fee?",
+      "A public listing shows a consultation fee of ₹100. Please confirm the current fee when you call 099304 09832."
+    ],
+    [
+      "Does Mahavir Dental Clinic have another branch?",
+      "Yes, public listings show a second Mahavir location at Katai Naka, Kalyan–Shil Road, Dombivli East. This website covers the Manpada Road clinic."
+    ],
+    [
+      "How do I book an appointment?",
+      "Call 099304 09832 and the clinic will confirm a suitable time."
+    ]
+  ]
+}
